@@ -1,7 +1,5 @@
 ## Welcome to Awesome Forms 👋
 
-**Build clean, multi-step forms with smart logic, without the usual clutter.**
-
 Awesome Forms is a modern form builder designed for creators, agencies, and businesses who want high-converting forms in minutes.
 
 ### ✨ Highlights
