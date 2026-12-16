@@ -1,6 +1,6 @@
 ## Welcome to Awesome Forms 👋
 
-Awesome Forms is a modern form builder designed for creators, agencies, and businesses who want high-converting forms in minutes.
+Awesome Forms is a modern form builder for creators, agencies, and businesses who want high-converting forms in minutes.
 
 ### ✨ Highlights
 - **Flexible Layouts:** Switch seamlessly between classic single-page forms and conversational one-question-at-a-time flows.
